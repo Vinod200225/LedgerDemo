@@ -2,9 +2,23 @@
 
 A **showcase-only** build of the Ledger personal-finance PWA.
 
+### ▶️ Live demo: **https://vinod200225.github.io/LedgerDemo/**
+
 > ⚠️ Everything in this build is **fake**. There are no real amounts, no real
 > people, **no Google Sheets links, no API keys, and no backend**. It runs
 > entirely on local demo data and is meant purely for demonstration.
+
+---
+
+## Install as a home-screen app (PWA)
+
+Open the [live demo](https://vinod200225.github.io/LedgerDemo/) on your phone:
+
+- **iPhone / iPad (Safari):** tap **Share** → **Add to Home Screen**
+- **Android (Chrome):** tap the **⋮** menu → **Install app** / **Add to Home screen**
+- **Desktop (Chrome/Edge):** click the **install icon** in the address bar
+
+It installs standalone (no browser bar) with its own app icon.
 
 ---
 
@@ -70,6 +84,15 @@ This is a sample fork of the production app. To make it safe to share:
 - ✅ Replaced remote sync with a local-only stub (`context/SyncContext.jsx`)
 - ✅ Replaced live data with two fake datasets (`config/demoPersonal.js`, `demoPrivate.js`)
 - ✅ Built-in demo passwords so it runs with zero configuration
+
+---
+
+## Deployment
+
+Hosted on **GitHub Pages**. Every push to `main` triggers the workflow in
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml), which builds the
+app and publishes `dist/` to Pages — no secrets or manual steps required. The
+Vite `base` is set to `/LedgerDemo/` to match the Pages sub-path.
 
 ---
 
